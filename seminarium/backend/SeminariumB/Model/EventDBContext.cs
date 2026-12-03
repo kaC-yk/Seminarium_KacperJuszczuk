@@ -1,10 +1,15 @@
-﻿namespace SeminariumB.Model
+﻿using Microsoft.AspNetCore.Mvc;
+using Microsoft.EntityFrameworkCore;
+
+namespace SeminariumB.Model
 {
-    public class EventDBContext
+    public class EventDbContext : DbContext
     {
-        public int id { get; set; }
-        public string EventName { get; set; }
-        public string EventDescription { get; set; }
+        public EventDbContext(DbContextOptions<EventDbContext> options)
+        : base(options)
+        {
+        }
+        public DbSet<EventDB> Events { get; set; }
 
     }
 }
