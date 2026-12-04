@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SeminariumB")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6951a0777cd7f6ecabe3024b1fd74e3bab0c3b34")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56104ac6d07e0394119a3c6caeda986cd16ae777")]
 [assembly: System.Reflection.AssemblyProductAttribute("SeminariumB")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SeminariumB")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
