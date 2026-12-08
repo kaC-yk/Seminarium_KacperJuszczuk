@@ -55,3 +55,6 @@
    ```bash
    git clone [https://github.com/twoja-nazwa-uzytkownika/nazwa-repozytorium.git](https://github.com/twoja-nazwa-uzytkownika/nazwa-repozytorium.git)
    cd nazwa-repozytorium
+'''
+**[TODO] zaaktualizować readme
+
