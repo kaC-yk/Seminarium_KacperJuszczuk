@@ -14,7 +14,7 @@ export default function TabLayout() {
   const colorScheme = useColorScheme();
   return (
    
-    <view className="flex-1 bg-blue-900 dark:bg-gray-600 ">
+    <view className="flex-1 bg-blue-900 dark:bg-gray-800 ">
  <Header/>
  <Whole/>
  <Footer/>
