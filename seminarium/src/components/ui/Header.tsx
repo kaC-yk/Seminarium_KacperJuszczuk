@@ -1,15 +1,13 @@
-import * as React from 'react';
-import { Icon } from '@iconify/react';
+import * as React from "react";
+import { Icon } from "@iconify/react";
 
 export default function Header() {
- 
   const [dotStyle, setDotStyle] = React.useState({ left: 0, opacity: 0 });
   const navContainerRef = React.useRef(null);
 
- 
   const handleMouseEnter = (e) => {
     if (!navContainerRef.current) return;
-    
+
     const containerRect = navContainerRef.current.getBoundingClientRect();
     const itemRect = e.currentTarget.getBoundingClientRect();
 
@@ -22,18 +20,15 @@ export default function Header() {
     });
   };
 
-
   const handleMouseLeave = () => {
     setDotStyle((prev) => ({ ...prev, opacity: 0 }));
   };
 
   const navItemClass =
-    'cursor-pointer flex flex-row justify-between items-center space-x-2 hover:bg-gray-200 dark:hover:bg-gray-700 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 rounded-lg px-2 py-1';
+    "cursor-pointer flex flex-row justify-between items-center bg-black-300 space-x-2 hover:bg-gray-200 dark:hover:bg-gray-700 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 rounded-lg px-2 py-1";
 
   return (
-    <div className="flex flex-row items-center justify-center px-4 py-4 dark:bg-black-500 shadow-md text-xs w-full relative">
-      
-   
+    <div className="flex flex-row min-h-[64px] items-center justify-center px-4 py-4 dark:bg-black-800 bg-blue-900  shadow-md text-xs w-full relative">
       <div
         ref={navContainerRef}
         onMouseLeave={handleMouseLeave}
@@ -41,7 +36,7 @@ export default function Header() {
       >
         {/* Strona główna */}
         <div onMouseEnter={handleMouseEnter} className={navItemClass}>
-          <Icon icon="lucide:globe" height="24" style={{ color: '#d7c4c4' }} />
+          <Icon icon="lucide:globe" height="24" style={{ color: "#d7c4c4" }} />
           <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
             Strona główna
           </span>
@@ -49,7 +44,7 @@ export default function Header() {
 
         {/* Bliskie kontakty */}
         <div onMouseEnter={handleMouseEnter} className={navItemClass}>
-          <Icon icon="lucide:users" height="24" style={{ color: '#d7c4c4' }} />
+          <Icon icon="lucide:users" height="24" style={{ color: "#d7c4c4" }} />
           <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
             Bliskie kontakty
           </span>
@@ -57,7 +52,7 @@ export default function Header() {
 
         {/* Mapa */}
         <div onMouseEnter={handleMouseEnter} className={navItemClass}>
-          <Icon icon="lucide:map" height="24" style={{ color: '#d7c4c4' }} />
+          <Icon icon="lucide:map" height="24" style={{ color: "#d7c4c4" }} />
           <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
             Mapa
           </span>
@@ -65,7 +60,11 @@ export default function Header() {
 
         {/* Dyskusje */}
         <div onMouseEnter={handleMouseEnter} className={navItemClass}>
-          <Icon icon="lucide:message-circle" height="24" style={{ color: '#d7c4c4' }} />
+          <Icon
+            icon="lucide:message-circle"
+            height="24"
+            style={{ color: "#d7c4c4" }}
+          />
           <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
             Dyskusje
           </span>
@@ -73,7 +72,11 @@ export default function Header() {
 
         {/* Zagrożenie ogólnoeuropejskie */}
         <div onMouseEnter={handleMouseEnter} className={navItemClass}>
-          <Icon icon="lucide:alert-triangle" height="24" style={{ color: '#d7c4c4' }} />
+          <Icon
+            icon="lucide:alert-triangle"
+            height="24"
+            style={{ color: "#d7c4c4" }}
+          />
           <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
             Zagrożenie ogólnoeuropejskie
           </span>
@@ -92,9 +95,8 @@ export default function Header() {
         </span>
       </div>
 
-
       <div className="group cursor-pointer flex flex-col items-center space-x-2 hover:bg-gray-200 dark:hover:bg-gray-700 transition delay-150 duration-300 ease-in-out hover:-translate-y-1 hover:scale-110 rounded-lg px-2 py-1 absolute right-5">
-        <Icon icon="lucide:settings" height="24" style={{ color: '#d7c4c4' }} />
+        <Icon icon="lucide:settings" height="24" style={{ color: "#d7c4c4" }} />
         <span className="text-lg font-bold text-gray-900 dark:text-gray-100">
           Profil
         </span>
@@ -103,7 +105,6 @@ export default function Header() {
           <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-rose-500"></span>
         </span>
       </div>
-
     </div>
   );
 }

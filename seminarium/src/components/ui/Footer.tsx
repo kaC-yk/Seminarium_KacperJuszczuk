@@ -1,10 +1,29 @@
-import * as React from 'react';
-import { Platform } from 'react-native';
-export default function Footer() {
+import * as React from "react";
+import { View, StyleSheet } from "react-native";
+import { IconButton } from "react-native-paper";
+
+export default function CenteredIconBtn() {
   return (
-    <div className="flex flex-col items-center justify-center px-4 bg-black-100 dark:bg-gray-900 sticky top-0 absolute bottom-0 w-full">
-      <div className="text-lg font-bold text-gray-900 dark:text-gray-100">Witaj w aplikacji!</div>
-      <div className="text-md font-normal text-gray-700 dark:text-gray-300">stopka</div>
-    </div>
+    //TODO dodać że w onPress ma się otwierać modal z formularzem do dodawania eventu 
+    <View style={styles.container}>
+      <IconButton
+        icon="plus"
+        mode="contained"
+        size={28}
+        iconColor="#ffffff"
+        containerColor="#1d4ed8"
+        onPress={() => console.log("Pressed")}
+      />
+      Dodaj nowy event
+    </View>
   );
-};
+}
+
+const styles = StyleSheet.create({
+  container: {
+    width: "100%",
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#1f2f3f",
+  },
+});

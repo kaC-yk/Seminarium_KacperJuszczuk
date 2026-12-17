@@ -1,24 +1,26 @@
-import { DarkTheme, DefaultTheme, ThemeProvider } from 'expo-router';
-import * as SplashScreen from 'expo-splash-screen';
-import { useColorScheme } from 'react-native';
-import Header from '../components/ui/Header';
-import '../../global.css';
-import Whole from '../components/ui/Whole';
-import Footer from '@/components/ui/Footer';
-
-
+import * as SplashScreen from "expo-splash-screen";
+import { View } from "react-native";
+import { PaperProvider } from "react-native-paper";
+import Header from "../components/ui/Header";
+import "../../global.css";
+import Whole from "../components/ui/Whole";
+import Footer from "@/components/ui/Footer";
 
 SplashScreen.preventAutoHideAsync();
 
 export default function TabLayout() {
-  const colorScheme = useColorScheme();
   return (
-   
-    <view className="flex-1 bg-blue-900 dark:bg-gray-800 ">
- <Header/>
- <Whole/>
- <Footer/>
-    </view>
-   
+    <PaperProvider>
+      <View
+        style={{ height: "100vh" as any, width: "100%", overflow: "hidden" }}
+        className="flex-col bg-gray-100 dark:bg-gray-800"
+      >
+        <Header />
+        <View style={{ flex: 1, minHeight: 0, width: "100%" }}>
+          <Whole />
+        </View>
+        <Footer />
+      </View>
+    </PaperProvider>
   );
 }
