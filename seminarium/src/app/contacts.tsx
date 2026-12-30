@@ -27,7 +27,7 @@ export default function Page() {
       <View style={styles.container}>
         <Header />
         <View>
-          <Whole />
+          <WholeFriends />
         </View>
 
         <Footer />
