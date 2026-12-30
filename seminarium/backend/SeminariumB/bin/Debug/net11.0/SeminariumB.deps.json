@@ -8,11 +8,15 @@
     ".NETCoreApp,Version=v11.0": {
       "SeminariumB/1.0.0": {
         "dependencies": {
-          "Microsoft.AspNetCore.OpenApi": "9.0.23",
-          "Microsoft.EntityFrameworkCore": "11.0.0",
-          "Microsoft.EntityFrameworkCore.Design": "11.0.0",
-          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.0",
-          "Microsoft.EntityFrameworkCore.Tools": "11.0.0"
+          "Microsoft.AspNetCore.OpenApi": "11.0.1",
+          "Microsoft.EntityFrameworkCore": "11.0.1",
+          "Microsoft.EntityFrameworkCore.Design": "11.0.1",
+          "Microsoft.EntityFrameworkCore.SqlServer": "11.0.1",
+          "Microsoft.EntityFrameworkCore.Tools": "11.0.1",
+          "SwaggerUI.AspNetCore": "5.36.0",
+          "Swashbuckle.AspNetCore.Swagger": "11.0.1",
+          "Swashbuckle.AspNetCore.SwaggerGen": "11.0.1",
+          "Swashbuckle.AspNetCore.SwaggerUI": "11.0.1"
         },
         "runtime": {
           "SeminariumB.dll": {}
@@ -27,23 +31,23 @@
           }
         }
       },
-      "Microsoft.AspNetCore.OpenApi/9.0.23": {
+      "Microsoft.AspNetCore.OpenApi/11.0.1": {
         "dependencies": {
-          "Microsoft.OpenApi": "1.6.31"
+          "Microsoft.OpenApi": "3.11.0"
         },
         "runtime": {
-          "lib/net9.0/Microsoft.AspNetCore.OpenApi.dll": {
-            "assemblyVersion": "9.0.23.0",
-            "fileVersion": "9.0.2326.52313",
+          "lib/net11.0/Microsoft.AspNetCore.OpenApi.dll": {
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.AspNetCore.OpenApi.dll"
           }
         }
       },
-      "Microsoft.Bcl.Cryptography/9.0.18": {
+      "Microsoft.Bcl.Cryptography/9.0.21": {
         "runtime": {
           "lib/net9.0/Microsoft.Bcl.Cryptography.dll": {
-            "assemblyVersion": "9.0.0.18",
-            "fileVersion": "9.0.1826.31522",
+            "assemblyVersion": "9.0.0.21",
+            "fileVersion": "9.0.2126.50404",
             "localPath": "Microsoft.Bcl.Cryptography.dll"
           }
         }
@@ -407,21 +411,21 @@
           }
         }
       },
-      "Microsoft.Data.SqlClient/7.1.1": {
+      "Microsoft.Data.SqlClient/7.1.2": {
         "dependencies": {
-          "Microsoft.Bcl.Cryptography": "9.0.18",
-          "Microsoft.Data.SqlClient.Extensions.Abstractions": "7.1.1",
-          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.1",
-          "Microsoft.Data.SqlClient.SNI.runtime": "7.1.0",
+          "Microsoft.Bcl.Cryptography": "9.0.21",
+          "Microsoft.Data.SqlClient.Extensions.Abstractions": "7.1.2",
+          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.2",
+          "Microsoft.Data.SqlClient.SNI.runtime": "7.1.2",
           "Microsoft.IdentityModel.JsonWebTokens": "8.16.0",
           "Microsoft.IdentityModel.Protocols.OpenIdConnect": "8.16.0",
           "Microsoft.SqlServer.Server": "1.0.0",
-          "System.Configuration.ConfigurationManager": "9.0.18"
+          "System.Configuration.ConfigurationManager": "9.0.21"
         },
         "runtime": {
           "lib/net9.0/Microsoft.Data.SqlClient.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.1.26272",
+            "fileVersion": "7.1.2.26316",
             "localPath": "Microsoft.Data.SqlClient.dll"
           }
         },
@@ -484,140 +488,140 @@
             "rid": "unix",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.1.26272",
+            "fileVersion": "7.1.2.26316",
             "localPath": "runtimes/unix/lib/net9.0/Microsoft.Data.SqlClient.dll"
           },
           "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll": {
             "rid": "win",
             "assetType": "runtime",
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.1.26272",
+            "fileVersion": "7.1.2.26316",
             "localPath": "runtimes/win/lib/net9.0/Microsoft.Data.SqlClient.dll"
           }
         }
       },
-      "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.1": {
+      "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.2": {
         "dependencies": {
-          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.1"
+          "Microsoft.Data.SqlClient.Internal.Logging": "7.1.2"
         },
         "runtime": {
           "lib/netstandard2.0/Microsoft.Data.SqlClient.Extensions.Abstractions.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.1.26272",
+            "fileVersion": "7.1.2.26316",
             "localPath": "Microsoft.Data.SqlClient.Extensions.Abstractions.dll"
           }
         }
       },
-      "Microsoft.Data.SqlClient.Internal.Logging/7.1.1": {
+      "Microsoft.Data.SqlClient.Internal.Logging/7.1.2": {
         "runtime": {
           "lib/netstandard2.0/Microsoft.Data.SqlClient.Internal.Logging.dll": {
             "assemblyVersion": "7.0.0.0",
-            "fileVersion": "7.1.1.26272",
+            "fileVersion": "7.1.2.26316",
             "localPath": "Microsoft.Data.SqlClient.Internal.Logging.dll"
           }
         }
       },
-      "Microsoft.Data.SqlClient.SNI.runtime/7.1.0": {
+      "Microsoft.Data.SqlClient.SNI.runtime/7.1.2": {
         "runtimeTargets": {
           "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-arm64",
             "assetType": "native",
-            "fileVersion": "7.1.0.0",
+            "fileVersion": "7.1.2.0",
             "localPath": "runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x64",
             "assetType": "native",
-            "fileVersion": "7.1.0.0",
+            "fileVersion": "7.1.2.0",
             "localPath": "runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll"
           },
           "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll": {
             "rid": "win-x86",
             "assetType": "native",
-            "fileVersion": "7.1.0.0",
+            "fileVersion": "7.1.2.0",
             "localPath": "runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore/11.0.0": {
+      "Microsoft.EntityFrameworkCore/11.0.1": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore.Abstractions": "11.0.0"
+          "Microsoft.EntityFrameworkCore.Abstractions": "11.0.1"
         },
         "runtime": {
           "lib/net11.0/Microsoft.EntityFrameworkCore.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.EntityFrameworkCore.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+      "Microsoft.EntityFrameworkCore.Abstractions/11.0.1": {
         "runtime": {
           "lib/net10.0/Microsoft.EntityFrameworkCore.Abstractions.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.EntityFrameworkCore.Abstractions.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Design/11.0.0": {
+      "Microsoft.EntityFrameworkCore.Design/11.0.1": {
         "dependencies": {
           "Humanizer.Core": "3.0.10",
           "Microsoft.Build.Framework": "18.9.6",
           "Microsoft.CodeAnalysis.CSharp": "5.9.0",
           "Microsoft.CodeAnalysis.CSharp.Workspaces": "5.9.0",
           "Microsoft.CodeAnalysis.Workspaces.MSBuild": "5.9.0",
-          "Microsoft.EntityFrameworkCore.Relational": "11.0.0",
-          "Microsoft.Extensions.DependencyModel": "11.0.0",
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.1",
+          "Microsoft.Extensions.DependencyModel": "11.0.1",
           "Mono.TextTemplating": "3.0.0"
         },
         "runtime": {
           "lib/net11.0/Microsoft.EntityFrameworkCore.Design.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.EntityFrameworkCore.Design.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+      "Microsoft.EntityFrameworkCore.Relational/11.0.1": {
         "dependencies": {
-          "Microsoft.EntityFrameworkCore": "11.0.0"
+          "Microsoft.EntityFrameworkCore": "11.0.1"
         },
         "runtime": {
           "lib/net11.0/Microsoft.EntityFrameworkCore.Relational.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.EntityFrameworkCore.Relational.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.SqlServer/11.0.0": {
+      "Microsoft.EntityFrameworkCore.SqlServer/11.0.1": {
         "dependencies": {
-          "Microsoft.Data.SqlClient": "7.1.1",
-          "Microsoft.EntityFrameworkCore.Relational": "11.0.0"
+          "Microsoft.Data.SqlClient": "7.1.2",
+          "Microsoft.EntityFrameworkCore.Relational": "11.0.1"
         },
         "runtime": {
           "lib/net11.0/Microsoft.EntityFrameworkCore.SqlServer.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.EntityFrameworkCore.SqlServer.dll"
           }
         }
       },
-      "Microsoft.EntityFrameworkCore.Tools/11.0.0": {
+      "Microsoft.EntityFrameworkCore.Tools/11.0.1": {
         "runtime": {
           "lib/net10.0/EFCore.Tools.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.126.57004",
             "localPath": "EFCore.Tools.dll"
           }
         }
       },
-      "Microsoft.Extensions.DependencyModel/11.0.0": {
+      "Microsoft.Extensions.DependencyModel/11.0.1": {
         "runtime": {
           "lib/net11.0/Microsoft.Extensions.DependencyModel.dll": {
-            "assemblyVersion": "11.0.0.0",
-            "fileVersion": "11.0.26.53018",
+            "assemblyVersion": "11.0.0.1",
+            "fileVersion": "11.0.126.57004",
             "localPath": "Microsoft.Extensions.DependencyModel.dll"
           }
         }
@@ -701,11 +705,11 @@
           }
         }
       },
-      "Microsoft.OpenApi/1.6.31": {
+      "Microsoft.OpenApi/3.11.0": {
         "runtime": {
-          "lib/netstandard2.0/Microsoft.OpenApi.dll": {
-            "assemblyVersion": "1.6.31.0",
-            "fileVersion": "1.6.31.0",
+          "lib/net8.0/Microsoft.OpenApi.dll": {
+            "assemblyVersion": "3.11.0.0",
+            "fileVersion": "3.11.0.0",
             "localPath": "Microsoft.OpenApi.dll"
           }
         }
@@ -737,6 +741,48 @@
             "assemblyVersion": "3.0.0.0",
             "fileVersion": "3.0.0.1",
             "localPath": "Mono.TextTemplating.dll"
+          }
+        }
+      },
+      "SwaggerUI.AspNetCore/5.36.0": {
+        "runtime": {
+          "lib/net11.0/SwaggerUI.AspNetCore.dll": {
+            "assemblyVersion": "5.36.0.0",
+            "fileVersion": "5.36.0.0",
+            "localPath": "SwaggerUI.AspNetCore.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.Swagger/11.0.1": {
+        "dependencies": {
+          "Microsoft.OpenApi": "3.11.0"
+        },
+        "runtime": {
+          "lib/net11.0/Swashbuckle.AspNetCore.Swagger.dll": {
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
+            "localPath": "Swashbuckle.AspNetCore.Swagger.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
+        "dependencies": {
+          "Swashbuckle.AspNetCore.Swagger": "11.0.1"
+        },
+        "runtime": {
+          "lib/net11.0/Swashbuckle.AspNetCore.SwaggerGen.dll": {
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerGen.dll"
+          }
+        }
+      },
+      "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
+        "runtime": {
+          "lib/net11.0/Swashbuckle.AspNetCore.SwaggerUI.dll": {
+            "assemblyVersion": "11.0.1.0",
+            "fileVersion": "11.0.1.3345",
+            "localPath": "Swashbuckle.AspNetCore.SwaggerUI.dll"
           }
         }
       },
@@ -814,14 +860,14 @@
           }
         }
       },
-      "System.Configuration.ConfigurationManager/9.0.18": {
+      "System.Configuration.ConfigurationManager/9.0.21": {
         "dependencies": {
-          "System.Security.Cryptography.ProtectedData": "9.0.18"
+          "System.Security.Cryptography.ProtectedData": "9.0.21"
         },
         "runtime": {
           "lib/net9.0/System.Configuration.ConfigurationManager.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1826.31522",
+            "fileVersion": "9.0.2126.50404",
             "localPath": "System.Configuration.ConfigurationManager.dll"
           }
         }
@@ -839,11 +885,11 @@
           }
         }
       },
-      "System.Security.Cryptography.ProtectedData/9.0.18": {
+      "System.Security.Cryptography.ProtectedData/9.0.21": {
         "runtime": {
           "lib/net9.0/System.Security.Cryptography.ProtectedData.dll": {
             "assemblyVersion": "9.0.0.0",
-            "fileVersion": "9.0.1826.31522",
+            "fileVersion": "9.0.2126.50404",
             "localPath": "System.Security.Cryptography.ProtectedData.dll"
           }
         }
@@ -863,19 +909,19 @@
       "path": "humanizer.core/3.0.10",
       "hashPath": "humanizer.core.3.0.10.nupkg.sha512"
     },
-    "Microsoft.AspNetCore.OpenApi/9.0.23": {
+    "Microsoft.AspNetCore.OpenApi/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-XUQFCu5oKjV+s6Sl/2twvanjwQ+zI7wPwGuYWK1LcsSjoFKkRx1hOQm09j/lsGq/M9gFPGVGhS/B9v5chpykKw==",
-      "path": "microsoft.aspnetcore.openapi/9.0.23",
-      "hashPath": "microsoft.aspnetcore.openapi.9.0.23.nupkg.sha512"
+      "sha512": "sha512-irgiFC7FDQQ9vCesP2UCAeg1KnaPEzLxiQEvKhMUAAwVvac6DEewMzMegTIzspRn0GntGTBg8TSXb+dwzDOWnw==",
+      "path": "microsoft.aspnetcore.openapi/11.0.1",
+      "hashPath": "microsoft.aspnetcore.openapi.11.0.1.nupkg.sha512"
     },
-    "Microsoft.Bcl.Cryptography/9.0.18": {
+    "Microsoft.Bcl.Cryptography/9.0.21": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-42XcqOGj0jTNW6FphUEuhNLCdVQsYbYCf2pPlkWdz1uDyxxirpcxyjg7pWIBgPCjzk6rv/irgLya/2tDJKIpYg==",
-      "path": "microsoft.bcl.cryptography/9.0.18",
-      "hashPath": "microsoft.bcl.cryptography.9.0.18.nupkg.sha512"
+      "sha512": "sha512-IhLL+yg+vSw/m8IJIPP0oWZ6Nzwvun7Dm9UNnJ13cDH+0hK2C5Ut7kr0hXLPOusAz6YugPcQbsSXImTNgil2ew==",
+      "path": "microsoft.bcl.cryptography/9.0.21",
+      "hashPath": "microsoft.bcl.cryptography.9.0.21.nupkg.sha512"
     },
     "Microsoft.Build.Framework/18.9.6": {
       "type": "package",
@@ -919,82 +965,82 @@
       "path": "microsoft.codeanalysis.workspaces.msbuild/5.9.0",
       "hashPath": "microsoft.codeanalysis.workspaces.msbuild.5.9.0.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient/7.1.1": {
+    "Microsoft.Data.SqlClient/7.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Moz4+bba/OdEM9I4jXWggduJ4sqoNcgVAQyXG/dNnGGvnS/YDr2fTjP83fg5YX3drgRki6fRAhR94P8dAZgZtQ==",
-      "path": "microsoft.data.sqlclient/7.1.1",
-      "hashPath": "microsoft.data.sqlclient.7.1.1.nupkg.sha512"
+      "sha512": "sha512-guqzpThPuZhyrNAKLyNRB0NtuR87gw5iZbF5QniyKZXtESAP3kcPEN9bwJ0ZVYXjfXbSCIv15S0kRh9YTrz0sQ==",
+      "path": "microsoft.data.sqlclient/7.1.2",
+      "hashPath": "microsoft.data.sqlclient.7.1.2.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.1": {
+    "Microsoft.Data.SqlClient.Extensions.Abstractions/7.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-qP/zUOCJwfKqWNC9o+TWqltfNbLnZi1APNpJZgj0yeEJhoI+h+eoQLX+331yZHNOlDxdafZLP5arW/yrS1jAAw==",
-      "path": "microsoft.data.sqlclient.extensions.abstractions/7.1.1",
-      "hashPath": "microsoft.data.sqlclient.extensions.abstractions.7.1.1.nupkg.sha512"
+      "sha512": "sha512-UaHg/zJIaJRF+Qu6ywK9s66CL3digE+X640sfjUsF8TCY5gGapNXgHgm+HJ5VWnKgQF1ksHygRRKc8aV6orlJQ==",
+      "path": "microsoft.data.sqlclient.extensions.abstractions/7.1.2",
+      "hashPath": "microsoft.data.sqlclient.extensions.abstractions.7.1.2.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.Internal.Logging/7.1.1": {
+    "Microsoft.Data.SqlClient.Internal.Logging/7.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-bVqbATLnHQngue7U9K7GRnzvfdDa7IyiBU2vijfU2vBMBSZrAnQp/wXqNSfaVonckSaMXUk07wfujTqy9IVMdw==",
-      "path": "microsoft.data.sqlclient.internal.logging/7.1.1",
-      "hashPath": "microsoft.data.sqlclient.internal.logging.7.1.1.nupkg.sha512"
+      "sha512": "sha512-Ed+xxBVIUJPJNQGg6EnmIOsULBMl/xBXFouVGzc23/PpJx2EGuZtVu00pTOoaPXJB/J9pNnVOshpjKn63Xnvgw==",
+      "path": "microsoft.data.sqlclient.internal.logging/7.1.2",
+      "hashPath": "microsoft.data.sqlclient.internal.logging.7.1.2.nupkg.sha512"
     },
-    "Microsoft.Data.SqlClient.SNI.runtime/7.1.0": {
+    "Microsoft.Data.SqlClient.SNI.runtime/7.1.2": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-rWunOb6Dby0lcI82PohARcRbF+4x4wNKxnKRSHXhuwZMu8/cCS68DCfhceq4bv1gUEfoL5dWXHYnfxVvLQUN+Q==",
-      "path": "microsoft.data.sqlclient.sni.runtime/7.1.0",
-      "hashPath": "microsoft.data.sqlclient.sni.runtime.7.1.0.nupkg.sha512"
+      "sha512": "sha512-t5AECn7LT/VuS56mCQ+ps9LQy9ZJ23nIGoOfBpXfC35E4/sM4D9fbE0KnCqqKHemtwuFhe/QuTnneGChs5ez4Q==",
+      "path": "microsoft.data.sqlclient.sni.runtime/7.1.2",
+      "hashPath": "microsoft.data.sqlclient.sni.runtime.7.1.2.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore/11.0.0": {
+    "Microsoft.EntityFrameworkCore/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1zGKYhZMHG9gIfC89cC2QKM6DpNotDglm+UzYEV9dAWyLwJI8kLx+yfjAQVpC83iUzvr9y+1HJ0HZ8cOaosBXA==",
-      "path": "microsoft.entityframeworkcore/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.11.0.0.nupkg.sha512"
+      "sha512": "sha512-3FDEdLxNPSaBhGwiguzDcqCfoB6McyT0pvgdM6o3MwcAV37qKG7Gyy9VXL19m99R172AkdZG6Nm5xnO7/9jdeg==",
+      "path": "microsoft.entityframeworkcore/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.11.0.1.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Abstractions/11.0.0": {
+    "Microsoft.EntityFrameworkCore.Abstractions/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-iL0D3Dohk6bNYIHSM3VhvDXrJ+WXs7yMBVv+4L1ozxbsDmohG0T3ogd0mLgWBofu49BHGOgfFKgSGLsOirsjoQ==",
-      "path": "microsoft.entityframeworkcore.abstractions/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.abstractions.11.0.0.nupkg.sha512"
+      "sha512": "sha512-hSl+sv4V7je8/s58+VWRrvGb2wN0zGiai0RDbJ1D4GD08kozuU84PvoT/brpumUHwY+JkBFC5EceXhFCKaqnqw==",
+      "path": "microsoft.entityframeworkcore.abstractions/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.abstractions.11.0.1.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Design/11.0.0": {
+    "Microsoft.EntityFrameworkCore.Design/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-Es5nsrAhEtzFa0ExUIcfB5LVtC6eBKy8t1zMf/XjVbKc1Pc01POdiRFrkPYO59F5sA5RBVGqnK0inAYaVKFmdg==",
-      "path": "microsoft.entityframeworkcore.design/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.design.11.0.0.nupkg.sha512"
+      "sha512": "sha512-hON6kMtgzWN5X7AKajHGC/mDxtIsGhBjjJtyP0+OvofH1HMeMbjy3lQjJ6PxVM5Lq6f8las/rsT189XEoMc2og==",
+      "path": "microsoft.entityframeworkcore.design/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.design.11.0.1.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Relational/11.0.0": {
+    "Microsoft.EntityFrameworkCore.Relational/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-yGS+J269mYUl8V17rHWaeFDySoUnGdiugIzszlNZr0F2+JirFatQyw2s2He92wyYIuy/Y3Yv3QLdq/HdTSj7cA==",
-      "path": "microsoft.entityframeworkcore.relational/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.relational.11.0.0.nupkg.sha512"
+      "sha512": "sha512-C8UJpziGSgsmIhHGO1LcxTTgB8vhangZhvTwD3oA083qNuBOtaSTexnvGsnjZlpgpmcF+ziSuaRQlUBNiW6tlw==",
+      "path": "microsoft.entityframeworkcore.relational/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.relational.11.0.1.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.SqlServer/11.0.0": {
+    "Microsoft.EntityFrameworkCore.SqlServer/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-jLzDl9VbMRPQGKddrNWCL7xS7S4xjvIwgwI1jQ+qbiDWiKiXXvn4Isj8L1CoiwoNZlKLuxeORj5HfPzn6UJJNw==",
-      "path": "microsoft.entityframeworkcore.sqlserver/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.sqlserver.11.0.0.nupkg.sha512"
+      "sha512": "sha512-3CFagGvhHpiNZT7MvxGvYitQ4kN6lKHbcFt4Qdwj5iJL+B6b08vqo5ejChNeDmwy5vxFn9NF9VRd5bfdG5+syA==",
+      "path": "microsoft.entityframeworkcore.sqlserver/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.sqlserver.11.0.1.nupkg.sha512"
     },
-    "Microsoft.EntityFrameworkCore.Tools/11.0.0": {
+    "Microsoft.EntityFrameworkCore.Tools/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-mhTDLNxH23ha4OqeoeUNcom0vMRLWGRtYrVN0HXiWmBnPs5tAIFrupabkidKDgesI8fPQbUiD01J51haSWONRA==",
-      "path": "microsoft.entityframeworkcore.tools/11.0.0",
-      "hashPath": "microsoft.entityframeworkcore.tools.11.0.0.nupkg.sha512"
+      "sha512": "sha512-cCtWw43J0elwnAKvz/s5y0qRretXSV0Imxp+w1Lo0uaVKZc/Lg61ZUyha8N3xMU+aRToEPpgDKq0AmPSG9U8OA==",
+      "path": "microsoft.entityframeworkcore.tools/11.0.1",
+      "hashPath": "microsoft.entityframeworkcore.tools.11.0.1.nupkg.sha512"
     },
-    "Microsoft.Extensions.DependencyModel/11.0.0": {
+    "Microsoft.Extensions.DependencyModel/11.0.1": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-K6M9zulTQ3OU0myKAcBb/Gbfw/aTKa3wlxyDhwfOmT7Wavoxe0lzAkeDjS5+/1dqcgGDUZtIykJIo3T4W7zKbQ==",
-      "path": "microsoft.extensions.dependencymodel/11.0.0",
-      "hashPath": "microsoft.extensions.dependencymodel.11.0.0.nupkg.sha512"
+      "sha512": "sha512-EsXvk6+c5Z1eINVrzV0mbKmyat6yt23K6m5jWpspmAQGOfR3iGk8MvJR5zZokt4hin4JBUXjcoVRevIXcucATg==",
+      "path": "microsoft.extensions.dependencymodel/11.0.1",
+      "hashPath": "microsoft.extensions.dependencymodel.11.0.1.nupkg.sha512"
     },
     "Microsoft.IdentityModel.Abstractions/8.16.0": {
       "type": "package",
@@ -1045,12 +1091,12 @@
       "path": "microsoft.net.stringtools/18.9.6",
       "hashPath": "microsoft.net.stringtools.18.9.6.nupkg.sha512"
     },
-    "Microsoft.OpenApi/1.6.31": {
+    "Microsoft.OpenApi/3.11.0": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-58ggc22i0BKvHuVoj5oVVQ7EbMkEMY0FvGeoQ/yBemk36pUbroDoj1XxRTnCi+fsgDTDuf+YZmigHkEzs5B2wA==",
-      "path": "microsoft.openapi/1.6.31",
-      "hashPath": "microsoft.openapi.1.6.31.nupkg.sha512"
+      "sha512": "sha512-kvQz+mL/fnDw2VaE8zMyQhbMv7FmOYUydIhCVNKxQdrLu9XiMT/07DHwJ5YkRO2uzcxTFvMAKFKKywxoyLKHcA==",
+      "path": "microsoft.openapi/3.11.0",
+      "hashPath": "microsoft.openapi.3.11.0.nupkg.sha512"
     },
     "Microsoft.SqlServer.Server/1.0.0": {
       "type": "package",
@@ -1072,6 +1118,34 @@
       "sha512": "sha512-YqueG52R/Xej4VVbKuRIodjiAhV0HR/XVbLbNrJhCZnzjnSjgMJ/dCdV0akQQxavX6hp/LC6rqLGLcXeQYU7XA==",
       "path": "mono.texttemplating/3.0.0",
       "hashPath": "mono.texttemplating.3.0.0.nupkg.sha512"
+    },
+    "SwaggerUI.AspNetCore/5.36.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yfJPlxCeLiCP9l8Cbps7z22F9tGtGZz1TvyLKtD6e5JmAmsfub1F9EzrxN8/EtFfpxfoi02yKhrHayW3Tqd8VA==",
+      "path": "swaggerui.aspnetcore/5.36.0",
+      "hashPath": "swaggerui.aspnetcore.5.36.0.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.Swagger/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tTcRgM4wIEYZEHMUi0f3miviaIBrsmLtyT6Hl+cp3VBsMHkGbXgDal3QEOaMg6wU36radS2iXZakN7xMFt5u1w==",
+      "path": "swashbuckle.aspnetcore.swagger/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swagger.11.0.1.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerGen/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QRnhVGmkzSiD+9WAlYWfCjwD1erUjQjP1Y73Q2yaw0a5RqCvXsOMqyY7gyaSAIx/Q4TWmGpcAPjWk7Z6dPipAQ==",
+      "path": "swashbuckle.aspnetcore.swaggergen/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggergen.11.0.1.nupkg.sha512"
+    },
+    "Swashbuckle.AspNetCore.SwaggerUI/11.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Mu0j015xm7W/Axz6J6bXrh+/qEiyUGQUIGrWWvivv732yO1LtnmyV3zRwWB1dOFvlrU/CWUZqIYe1+hIcsCacg==",
+      "path": "swashbuckle.aspnetcore.swaggerui/11.0.1",
+      "hashPath": "swashbuckle.aspnetcore.swaggerui.11.0.1.nupkg.sha512"
     },
     "System.CodeDom/6.0.0": {
       "type": "package",
@@ -1122,12 +1196,12 @@
       "path": "system.composition.typedparts/10.0.1",
       "hashPath": "system.composition.typedparts.10.0.1.nupkg.sha512"
     },
-    "System.Configuration.ConfigurationManager/9.0.18": {
+    "System.Configuration.ConfigurationManager/9.0.21": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-/1q0MHB2xKyTFRC5tk+oL3Ahi+QK0UPI6Qk6Xc5z5BW6otR2T9wwWmEW/LZX98cq7UOmu+7sZ5HNwuq61zrNtg==",
-      "path": "system.configuration.configurationmanager/9.0.18",
-      "hashPath": "system.configuration.configurationmanager.9.0.18.nupkg.sha512"
+      "sha512": "sha512-q9yXPb2WrT/TtIXdIjM2OBCQIQO2lc1NmgWKdRlZZGHYNED5GKkk3UlGbcYFaqLRGw8Y2glC0A3//hvvnAE1ag==",
+      "path": "system.configuration.configurationmanager/9.0.21",
+      "hashPath": "system.configuration.configurationmanager.9.0.21.nupkg.sha512"
     },
     "System.IdentityModel.Tokens.Jwt/8.16.0": {
       "type": "package",
@@ -1136,12 +1210,12 @@
       "path": "system.identitymodel.tokens.jwt/8.16.0",
       "hashPath": "system.identitymodel.tokens.jwt.8.16.0.nupkg.sha512"
     },
-    "System.Security.Cryptography.ProtectedData/9.0.18": {
+    "System.Security.Cryptography.ProtectedData/9.0.21": {
       "type": "package",
       "serviceable": true,
-      "sha512": "sha512-1/iz9Eex1TBMYdAk+m3igaMvL+nk+rY1EqL6u93an/j1ghxmB24vGOKXkVFy3NSPA39s1H/+SNoK257tHoXoLA==",
-      "path": "system.security.cryptography.protecteddata/9.0.18",
-      "hashPath": "system.security.cryptography.protecteddata.9.0.18.nupkg.sha512"
+      "sha512": "sha512-zyXIA630BG8DQnWzzS6WATjnnzXdelvJaW9U/qajt+09JV7Xvu8YuvQdwLldmPF4W5jYS76811eGcDdXxGYmfw==",
+      "path": "system.security.cryptography.protecteddata/9.0.21",
+      "hashPath": "system.security.cryptography.protecteddata.9.0.21.nupkg.sha512"
     }
   }
 }
