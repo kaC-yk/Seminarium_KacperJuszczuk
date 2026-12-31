@@ -122,5 +122,129 @@
       }
     ],
     "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "PostAdd",
+    "RelativePath": "api/Friends/Add",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newFriend",
+        "Type": "SeminariumB.Model.Friends",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Int32",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "GetByID",
+    "RelativePath": "api/Friends/ByID/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "SeminariumB.Model.Friends",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "Delete",
+    "RelativePath": "api/Friends/Delete",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "GetListAsync",
+    "RelativePath": "api/Friends/List",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SeminariumB.Model.Friends, SeminariumB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "GetListSortedByNameDecending",
+    "RelativePath": "api/Friends/ListSortedByNameDecending",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[SeminariumB.Model.Friends, SeminariumB, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "SeminariumB.Controllers.FriendsController",
+    "Method": "PutUpdate",
+    "RelativePath": "api/Friends/Update",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "updatedFriend",
+        "Type": "SeminariumB.Model.Friends",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

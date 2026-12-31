@@ -1,6 +1,7 @@
 import * as React from "react";
 import { View, StyleSheet } from "react-native";
 import { IconButton } from "react-native-paper";
+import { router, useRouter } from "expo-router";
 
 export default function CenteredIconBtn() {
   return (
@@ -12,7 +13,7 @@ export default function CenteredIconBtn() {
         size={28}
         iconColor="#ffffff"
         containerColor="#1d4ed8"
-        onPress={() => console.log("Pressed")}
+         onPress={() => router.push("/add-event")}
       />
       Dodaj nowy event
     </View>

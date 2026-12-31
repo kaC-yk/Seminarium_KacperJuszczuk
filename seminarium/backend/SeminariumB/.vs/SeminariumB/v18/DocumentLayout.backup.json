@@ -7,20 +7,28 @@
       "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\model\\eventdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:model\\eventdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\controllers\\friendscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:controllers\\friendscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\model\\friends.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:model\\friends.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:controllers\\eventcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\seminariumb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
-      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:seminariumb.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\model\\eventdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:model\\eventdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\model\\friendsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:model\\friendsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|c:\\github\\seminarium_kacperjuszczuk\\seminarium\\backend\\seminariumb\\model\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1617FBF9-CC82-40FC-B0A7-7F02445E585D}|SeminariumB.csproj|solutionrelative:model\\eventdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -30,62 +38,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "EventDB.cs",
-              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDB.cs",
-              "RelativeDocumentMoniker": "Model\\EventDB.cs",
-              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDB.cs",
-              "RelativeToolTip": "Model\\EventDB.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T23:35:11.163Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "appsettings.Development.json",
-              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\appsettings.Development.json",
-              "RelativeDocumentMoniker": "appsettings.Development.json",
-              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\appsettings.Development.json",
-              "RelativeToolTip": "appsettings.Development.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-12-29T23:47:04.321Z",
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAhAAAAAAAAAA==",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Program.cs*",
+              "RelativeToolTip": "Program.cs*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwCEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T23:40:24.869Z",
+              "WhenOpened": "2026-12-31T00:00:47.677Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SeminariumB.http",
-              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\SeminariumB.http",
-              "RelativeDocumentMoniker": "SeminariumB.http",
-              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\SeminariumB.http",
-              "RelativeToolTip": "SeminariumB.http",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2026-12-29T23:37:55.361Z",
+              "DocumentIndex": 2,
+              "Title": "Friends.cs",
+              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\Friends.cs",
+              "RelativeDocumentMoniker": "Model\\Friends.cs",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\Friends.cs",
+              "RelativeToolTip": "Model\\Friends.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T22:41:50.748Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
@@ -97,9 +76,86 @@
               "RelativeDocumentMoniker": "Controllers\\EventController.cs",
               "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Controllers\\EventController.cs",
               "RelativeToolTip": "Controllers\\EventController.cs",
-              "ViewState": "AgIAAA0AAAAAAAAAAAA1wBUAAAAVAAAAAAAAAA==",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAuwJAAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T23:27:11.601Z",
+              "WhenOpened": "2026-12-30T20:36:14.193Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FriendsDBContext.cs",
+              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\FriendsDBContext.cs",
+              "RelativeDocumentMoniker": "Model\\FriendsDBContext.cs",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\FriendsDBContext.cs",
+              "RelativeToolTip": "Model\\FriendsDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T20:17:40.052Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventDB.cs",
+              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDB.cs",
+              "RelativeDocumentMoniker": "Model\\EventDB.cs",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDB.cs",
+              "RelativeToolTip": "Model\\EventDB.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T22:46:07.85Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EventDBContext.cs",
+              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDBContext.cs",
+              "RelativeDocumentMoniker": "Model\\EventDBContext.cs",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Model\\EventDBContext.cs",
+              "RelativeToolTip": "Model\\EventDBContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-08T22:46:09.249Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "e006bc43-8f02-4f02-9b31-59e114c4b37f",
+        "Display": 0,
+        "X": 385,
+        "Y": 303,
+        "Width": 1540,
+        "Height": 680,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FriendsController.cs",
+              "DocumentMoniker": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Controllers\\FriendsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\FriendsController.cs",
+              "ToolTip": "C:\\GitHub\\Seminarium_KacperJuszczuk\\seminarium\\backend\\SeminariumB\\Controllers\\FriendsController.cs",
+              "RelativeToolTip": "Controllers\\FriendsController.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAAAHMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T20:36:04.356Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
             }

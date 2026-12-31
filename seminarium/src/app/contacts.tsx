@@ -5,6 +5,7 @@ import Header from "../components/ui/Header";
 import Footer from "../components/ui/Footer";
 import Whole from "../components/ui/Whole";
 import { Stack } from "expo-router";
+import WholeFriends from "@/components/WholeFriends";
 
 const styles = StyleSheet.create({
   container: {

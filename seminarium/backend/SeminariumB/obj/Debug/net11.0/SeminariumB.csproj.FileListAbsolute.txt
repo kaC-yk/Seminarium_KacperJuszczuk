@@ -170,5 +170,5 @@ C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\bin\Debug\net
 C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\bin\Debug\net11.0\SwaggerUI.AspNetCore.dll
 C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\bin\Debug\net11.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerUI.dll
-C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\obj\Debug\net11.0\staticwebassets.upToDateCheck.txt
 C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\bin\Debug\net11.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\GitHub\Seminarium_KacperJuszczuk\seminarium\backend\SeminariumB\obj\Debug\net11.0\staticwebassets.upToDateCheck.txt

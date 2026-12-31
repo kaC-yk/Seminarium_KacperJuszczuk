@@ -17,7 +17,7 @@ namespace SeminariumB.Controllers
                 _db = db;
             }
 
-            //api/Country/List
+            //api/EventDBy/List
             [ActionName("List")]
             [HttpGet]
             public async Task<ActionResult<List<EventDB>>> GetListAsync()
@@ -95,8 +95,8 @@ namespace SeminariumB.Controllers
                 if (!ModelState.IsValid)
                     return BadRequest(ModelState);
 
-                var countryDB = await _db.Events.FirstOrDefaultAsync(c => c.EventName == newEvent.EventName);
-                if (countryDB != null)
+                var eventDB = await _db.Events.FirstOrDefaultAsync(c => c.EventName == newEvent.EventName);
+                if (eventDB != null)
                     return Conflict($"Country with name {newEvent.EventName} already exists");
 
                 _db.Events.Add(newEvent); //Add to proxy -> repository

@@ -3,6 +3,10 @@ import { useRouter } from "expo-router";
 import { Button, IconButton, Surface, Text } from "react-native-paper";
 import { StyleSheet, View } from "react-native";
 
+
+//łączenie z bazą dla Eventu
+
+
 export default function Header() {
   const router = useRouter();
 
